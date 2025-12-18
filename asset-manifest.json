@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/react-admin-panel/static/css/main.bceaab56.css",
+    "main.js": "/react-admin-panel/static/js/main.3bc1ff03.js",
+    "static/js/453.117b0875.chunk.js": "/react-admin-panel/static/js/453.117b0875.chunk.js",
+    "static/media/person_two.jpg": "/react-admin-panel/static/media/person_two.348b2fcc3bf8c629eea7.jpg",
+    "static/media/person_four.jpg": "/react-admin-panel/static/media/person_four.dcc4b73631cb58bf3f0e.jpg",
+    "static/media/person_three.jpg": "/react-admin-panel/static/media/person_three.de2b26eaa2ee890243cb.jpg",
+    "static/media/person_one.jpg": "/react-admin-panel/static/media/person_one.cff9fc4c871ef770de92.jpg",
+    "static/media/home.svg": "/react-admin-panel/static/media/home.f9303d1a1eeb61e6d1f38f31dd625bf5.svg",
+    "static/media/alert.svg": "/react-admin-panel/static/media/alert.ee17e522263241b97d882b0e00c6adba.svg",
+    "static/media/budget.svg": "/react-admin-panel/static/media/budget.505dddf5c7243f6d0e91efb7727cb438.svg",
+    "static/media/wealth.svg": "/react-admin-panel/static/media/wealth.243e296d34e4b342c5886e547e442388.svg",
+    "static/media/gears.svg": "/react-admin-panel/static/media/gears.a6648f06885d01d0723fe84f2f9fc15a.svg",
+    "static/media/bills.svg": "/react-admin-panel/static/media/bills.4e4e4f3908cd5074cd5508a4cbf251f3.svg",
+    "static/media/report.svg": "/react-admin-panel/static/media/report.8a7cdf496382e0f771a29d2f9ac1b647.svg",
+    "static/media/card.svg": "/react-admin-panel/static/media/card.82fefee0b647631dc4bedbe90f060697.svg",
+    "static/media/check.svg": "/react-admin-panel/static/media/check.47640311089135a3c5307aa2e3cdedb2.svg",
+    "static/media/search.svg": "/react-admin-panel/static/media/search.b9edbe38d2a2abdb22992a4bae495846.svg",
+    "static/media/wallet.svg": "/react-admin-panel/static/media/wallet.be73d135e4632c6df5ccd4b260a2e15c.svg",
+    "static/media/bell.svg": "/react-admin-panel/static/media/bell.1362b91a4e9f3af2e1bf55a5b13d3b74.svg",
+    "index.html": "/react-admin-panel/index.html",
+    "static/media/user.svg": "/react-admin-panel/static/media/user.003b2f49d15b27c3cce9d0ecdb55ded1.svg",
+    "static/media/plane.svg": "/react-admin-panel/static/media/plane.42b7328c8f0e962e615f6ec83835d211.svg",
+    "static/media/empty_check.svg": "/react-admin-panel/static/media/empty_check.c56bc89b4c93779d47300fa3506fbe6d.svg",
+    "static/media/plus.svg": "/react-admin-panel/static/media/plus.d596a11e5eb4d14415112c474078cb31.svg",
+    "static/media/menu.svg": "/react-admin-panel/static/media/menu.671405f9050c951365cbfaf9273aadc7.svg",
+    "main.bceaab56.css.map": "/react-admin-panel/static/css/main.bceaab56.css.map",
+    "main.3bc1ff03.js.map": "/react-admin-panel/static/js/main.3bc1ff03.js.map",
+    "453.117b0875.chunk.js.map": "/react-admin-panel/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bceaab56.css",
+    "static/js/main.3bc1ff03.js"
+  ]
+}
